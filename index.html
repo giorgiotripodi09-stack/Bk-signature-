@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f5ef">
+<meta name="description" content="BK SIGNATURE — Institut de beauté. Des soins pensés pour révéler votre beauté.">
+<title>BK SIGNATURE | Institut de beauté</title>
+<style>
+:root{--ink:#28241f;--muted:#777067;--gold:#b79a68;--cream:#f8f5ef;--line:#e8e0d3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font-family:Georgia,'Times New Roman',serif}
+header{height:82px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee9e1;background:#fff}
+.brand{font-size:23px;letter-spacing:.22em;font-weight:500}.brand span{display:block;font:10px Arial,sans-serif;letter-spacing:.38em;text-align:center;color:var(--gold);margin-top:5px}
+nav{display:flex;gap:30px;font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}nav a{color:var(--ink);text-decoration:none}
+.hero{min-height:690px;display:grid;grid-template-columns:1.02fr .98fr;background:var(--cream)}
+.hero-copy{padding:110px 8vw 90px 12vw;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(48px,6vw,82px);font-weight:400;line-height:1.05;margin:26px 0}
+h1 em{color:var(--gold);font-weight:400}
+.lead{font:15px/1.9 Arial,sans-serif;color:var(--muted);max-width:420px}
+.cta{display:inline-block;margin-top:35px;padding:17px 27px;background:var(--ink);color:#fff;text-decoration:none;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;width:max-content}
+.hero-image{min-height:560px;background:linear-gradient(145deg,#e9e1d4,#cbb99c 55%,#a9916c);position:relative;display:flex;align-items:center;justify-content:center}
+.hero-image:after{content:"";position:absolute;inset:24px;border:1px solid rgba(255,255,255,.55)}
+.image-note{position:relative;z-index:1;text-align:center;color:#fff;text-shadow:0 1px 12px #77664e;font:11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase}
+.image-note strong{display:block;font:italic 34px Georgia,serif;letter-spacing:0;margin-bottom:12px}
+section{padding:105px 8vw;text-align:center}.section-kicker{font:10px Arial,sans-serif;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+h2{font-size:42px;font-weight:400;margin:20px 0 16px}.intro{font:14px/1.9 Arial,sans-serif;color:var(--muted);max-width:570px;margin:0 auto}
+.services{background:#fbfaf7}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:55px;text-align:left}
+.service{padding:36px 30px;border:1px solid var(--line);background:#fff;min-height:180px}.service small{font:10px Arial,sans-serif;letter-spacing:.18em;color:var(--gold)}.service h3{font-size:25px;font-weight:400;margin:17px 0 10px}.service p{font:13px/1.7 Arial,sans-serif;color:var(--muted)}
+.contact{background:var(--cream)}footer{padding:28px 7vw;display:flex;justify-content:space-between;font:10px Arial,sans-serif;letter-spacing:.12em;color:var(--muted)}
+@media(max-width:760px){header{height:auto;padding:22px 6vw;align-items:flex-start;gap:18px;flex-direction:column}nav{gap:17px;flex-wrap:wrap;font-size:9px}.hero{grid-template-columns:1fr}.hero-copy{padding:78px 8vw}.hero-image{min-height:390px}.service-grid{grid-template-columns:1fr}section{padding:75px 7vw}footer{gap:12px;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="brand">BK SIGNATURE<span>INSTITUT DE BEAUTÉ</span></div><nav><a href="#accueil">Accueil</a><a href="#univers">L'institut</a><a href="#soins">Les soins</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero" id="accueil">
+<div class="hero-copy"><div class="eyebrow">L'élégance du soin, la beauté du détail</div><h1>Révélez votre<br><em>signature.</em></h1><p class="lead">Un instant pour vous. Une expérience délicate où chaque soin célèbre votre beauté et votre bien-être.</p><a class="cta" href="#soins">Découvrir l'univers</a></div>
+<div class="hero-image" role="img" aria-label="Visuel d'accueil BK Signature"><div class="image-note"><strong>BK SIGNATURE</strong>Votre beauté, notre attention</div></div>
+</div>
+<section id="univers"><div class="section-kicker">Bienvenue chez BK SIGNATURE</div><h2>Un lieu pensé pour vous</h2><p class="intro">Une parenthèse de douceur dans un univers épuré, chaleureux et raffiné. Prenez le temps de vous retrouver.</p></section>
+<section class="services" id="soins"><div class="section-kicker">Nos prestations</div><h2>Le soin, dans chaque détail</h2><p class="intro">Découvrez prochainement nos prestations et nos rituels beauté.</p><div class="service-grid"><article class="service"><small>01 — BEAUTÉ</small><h3>Soins du visage</h3><p>Des gestes délicats pour prendre soin de votre peau.</p></article><article class="service"><small>02 — BIEN-ÊTRE</small><h3>Rituels détente</h3><p>Une pause précieuse pour relâcher les tensions.</p></article><article class="service"><small>03 — SIGNATURE</small><h3>Beauté personnalisée</h3><p>Une attention adaptée à vos envies et à vos besoins.</p></article></div></section>
+<section class="contact" id="contact"><div class="section-kicker">Restons en contact</div><h2>Votre moment commence ici.</h2><p class="intro">Les informations de réservation et les coordonnées de l'institut seront ajoutées ici.</p></section>
+</main><footer><span>© BK SIGNATURE</span><span>BEAUTÉ · BIEN-ÊTRE · ÉLÉGANCE</span></footer>
+</body></html>
